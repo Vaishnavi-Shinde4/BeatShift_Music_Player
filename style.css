@@ -1,0 +1,60 @@
+body{
+    height: 100vh;
+    align-items: center;
+     background: linear-gradient(60deg, 
+    red, orange, yellow, rgb(37, 236, 37), rgb(92, 92, 214), rgb(149, 62, 212), violet);
+    background-size: 400% 400%;
+    animation: rainbow 10s ease infinite;
+    color: white;
+}
+
+@keyframes rainbow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.navbar-brand {
+  font-size: 2rem;           /* Change size */
+  color: #ffcc00 !important; /* Bright yellow text */
+  background-color: #222 !important; /* Dark background */
+  padding: 5px 15px;
+  border-radius: 8px;
+}
+
+#navbarSupportedContent ul li a:hover{
+    color: #ffcc00;
+    border-bottom: #ffcc00;
+    padding-bottom:1px ;
+
+
+}
+
+#image {
+  border: 1px solid white;
+  border-radius: 50%;
+  margin: 10px;
+  padding: 10px;
+  
+  
+  height: 180px;
+  width: 180px;
+  object-fit: cover; 
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fav-heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.fav-heart.liked {
+  color: red;
+}
